@@ -30,7 +30,7 @@ nav a:hover{
 
 /* section */
 section{
-	width: 70%; /*視窗的80%*/
+	width: 75%; /*視窗的80%*/
 	margin: auto; /*物件置中*/
 	margin-top: 50px;
 }
@@ -41,7 +41,7 @@ article{
 	display: inline-block;
 	border:solid 3px #ffe047;
     width:180px;
-	margin: 60px; /*間格*/
+	margin: 35px; /*間格*/
 	border-radius: 8px;
 	overflow: hidden;
 	box-shadow: 2px 2px 6px #465e92;
